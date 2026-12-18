@@ -1,4 +1,3 @@
-import { pathToFileURL } from "url";
 import { createWriteStream } from "fs";
 import { createBar, printTitulo } from "../utils/ui.js";
 import { Crunch } from './crunch.js'
