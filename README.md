@@ -1,43 +1,27 @@
-# TBG - Script  
-Scripts criados para pentest.
+# TBGScript
 
-### Sobre o script
+**Toolkit modular de linha de comando para estudos e testes de segurança em ambientes autorizados.**
 
-![License](https://img.shields.io/badge/GPL--3.0-red?style=for-the-badge)![Metasploit](https://img.shields.io/badge/metasploit-2596CD?style=for-the-badge&logo=metasploit&logoColor=white)![Burp Suite](https://img.shields.io/badge/burpsuite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white)![Kali Linux](https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kali-linux&logoColor=white)![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
+O TBGScript reúne diferentes utilitários de segurança em uma interface de terminal, permitindo selecionar e executar módulos independentes.
 
-Uma ferramenta criada por @foxtec198 para metodos de estudos de segurança, use o script para metodos estudantis e nos responsabilizamos por qualquer ataque ou tentativa de forma ilegal.
+![Terminal TBGScript](images/ex.png)
 
-Repudiamos isso e de forma alguma incentivamos ataques nao supervisonados e fora de laboratório
-de teste (SandBox).
+## Destaques
 
-### Instalação
-Para realizarmos a instalação iremos utlizar **node js**.
-Mas aconselho que tenha python instalado, pois posteriormente, teremos modulos/scripts feitos em python também!
+- Módulo de teste de autenticação.
+- Geração de wordlists personalizadas.
+- Scanner de portas.
+- Módulo de geração de listas numéricas.
+- Auditoria e pontuação de wordlists.
 
-Use `nvm install latest` para instalar o node mais atualizado, em caso de duvidas de plataformas visite o site oficial: 
+## Tecnologias
 
-[Node Install](https://nodejs.org/en/download/current)
+![Node.js](https://img.shields.io/badge/Node.js-339933?logo=nodedotjs&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
+![Cybersecurity](https://img.shields.io/badge/Cybersecurity-Toolkit-222222)
 
-### Rodar
-Para inicializar é simples, basta primeiro instalar as dependencias, com `npm install` e após finalizar rode o modulo com `node main.js`
+## Uso responsável
 
-Irá aparecer algo como:
+Ferramenta voltada a estudo e laboratório. Utilize os módulos somente em sistemas próprios ou com autorização explícita.
 
-![Example 1](images/ex.png)
-
-
-> Nessa tela voce pode selecionar os modulos, lembre-se que eles são pra testes, fique a vontade para criar seus modulos e testar novas possibilidades.
-
-
-### Comandos
-
-Além da tabe de comandos de modulos existe uma padrão para que ele funcione como um modulo mesmo!
-
-| Comando | Função |
-|---------|--------|
-| `Q, Quit` | Sair do modulo de forma segura! |
-| `cls, CTRL + L` | Limpa a tela do modulo para melhor visualização |
-| `?, help` | Abre a tela de comandos internos do modulo para ajuda rápida |
-
-
-Basicamente é isso, para as demais finalidades espero que voce saiba o basico para continuar, do contrário, existem bons cursos de segurança no YouTube e Santander Academy.
+[Código-fonte](https://github.com/ghostlagado/TBGScript)
